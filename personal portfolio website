@@ -1,0 +1,12 @@
+name="Jayasree"
+education="B.tech student"
+skills=["python","Java","HTML","CSS"]
+project="Personal portfolio website"
+print("=====MY PORTFOLIO=====")
+print("Name:",name)
+print("Education:",education)
+print("\nmyskills:")
+for skill in skills:
+print("-",skill)
+print("\nmy project:",project)
+print("Thank You!")
